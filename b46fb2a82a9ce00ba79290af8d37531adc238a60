@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d5c5099_403a73e9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33232
+      },
+      "writtenOn": "2021-10-20T22:22:47Z",
+      "side": 1,
+      "message": "Matches instructions in fxb/84481, thanks!",
+      "revId": "b46fb2a82a9ce00ba79290af8d37531adc238a60",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
