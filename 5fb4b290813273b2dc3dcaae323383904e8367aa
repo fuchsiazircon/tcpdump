@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "914280b4_0feaae15",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33577
+      },
+      "writtenOn": "2023-09-20T01:00:02Z",
+      "side": 1,
+      "message": "Build gardener here -- hold off on submission until tree state is verified.",
+      "revId": "5fb4b290813273b2dc3dcaae323383904e8367aa",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
