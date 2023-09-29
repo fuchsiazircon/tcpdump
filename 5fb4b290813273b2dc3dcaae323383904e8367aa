@@ -16,6 +16,24 @@
       "message": "Build gardener here -- hold off on submission until tree state is verified.",
       "revId": "5fb4b290813273b2dc3dcaae323383904e8367aa",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e567d10_46d8539a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36079
+      },
+      "writtenOn": "2023-09-29T16:21:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "914280b4_0feaae15",
+      "revId": "5fb4b290813273b2dc3dcaae323383904e8367aa",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
