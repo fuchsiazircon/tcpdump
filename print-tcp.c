@@ -782,7 +782,7 @@ tcp_print(netdissect_options *ndo,
                 ldp_print(ndo, bp, length);
         } else if ((IS_SRC_OR_DST_PORT(NFS_PORT)) &&
                  length >= 4 && ND_TTEST_4(bp)) {
-                ND_PRINT("[https://fxbug.dev/84481] RPC/NFS REQUEST UNHANDLED");
+                ND_PRINT("[https://fxbug.dev/42165274] RPC/NFS REQUEST UNHANDLED");
         }
 
         return;
