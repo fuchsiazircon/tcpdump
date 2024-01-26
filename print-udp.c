@@ -436,7 +436,7 @@ udp_print(netdissect_options *ndo, const u_char *bp, u_int length,
 			break;
 
 		case PT_RPC:
-			ND_PRINT("[https://fxbug.dev/84481] PT_RPC not supported");
+			ND_PRINT("[https://fxbug.dev/42165274] PT_RPC not supported");
 			break;
 
 		case PT_RTP:
@@ -509,7 +509,7 @@ udp_print(netdissect_options *ndo, const u_char *bp, u_int length,
 
 	udpipaddr_print(ndo, ip, sport, dport);
 	if (!ndo->ndo_qflag) {
-		// UNIMPLEMENTED(https://fxbug.dev/84481)
+		// UNIMPLEMENTED(https://fxbug.dev/42165274)
 	}
 
 	if (ndo->ndo_vflag && !ndo->ndo_Kflag && !fragmented) {
