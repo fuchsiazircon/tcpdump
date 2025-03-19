@@ -121,6 +121,9 @@ The Regents of the University of California.  All rights reserved.\n";
 #else
 #include <sys/time.h>
 #include <sys/wait.h>
+#ifndef __Fuchsia__
+#include <sys/resource.h>
+#endif
 #include <pwd.h>
 #include <grp.h>
 #endif /* _WIN32 */
